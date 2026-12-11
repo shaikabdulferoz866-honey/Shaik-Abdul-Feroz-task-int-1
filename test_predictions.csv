@@ -1,0 +1,41 @@
+text,intent,split,predicted,score
+hi assistant,greeting,test,greeting,0.7308252278607967
+good morning bot,greeting,test,greeting,0.8613559384158337
+hey hello,greeting,test,greeting,0.9649986875238455
+greetings chatbot,greeting,test,greeting,0.805328271614891
+show order tracking,order_status,test,order_status,0.7540763626889737
+track my package please,order_status,test,order_status,0.8116575259512033
+check the status of my purchase,order_status,test,order_status,0.6260005651765576
+has my parcel shipped yet,order_status,test,order_status,0.6897211450505439
+do you offer express delivery,shipping,test,shipping,0.6180816173195075
+how many days does shipping take,shipping,test,shipping,0.5613941692674798
+tell me the delivery charge,shipping,test,shipping,0.7496678190744416
+is international shipping available,shipping,test,shipping,0.8638431059851893
+i need to return an order,returns,test,returns,0.7189873940548465
+how can i request a refund,returns,test,returns,0.8160198716472833
+can i exchange my item,returns,test,returns,0.6478605733410823
+what is the return deadline,returns,test,returns,0.5299597113933892
+which cards do you accept,payment,test,payment,0.5342714220814488
+how can i pay for my order,payment,test,order_status,0.4570711823812046
+payment transaction error,payment,test,payment,0.8684645030675684
+do you support upi payments,payment,test,fallback,0.2696254559617108
+when do you open,hours,test,hours,0.7006870264192997
+what are the support timings,hours,test,hours,0.7217391024552499
+office opening hours,hours,test,hours,0.9102543339776794
+do you work on weekends,hours,test,hours,0.4006352819259258
+give me your contact details,contact,test,contact,0.6235254111485792
+connect me with human support,contact,test,contact,0.7435657071594001
+i want to talk to an agent,contact,test,contact,0.8349710412580483
+how do i contact customer care,contact,test,contact,0.695886149968429
+bye assistant,goodbye,test,goodbye,0.5701932327850142
+see you later bot,goodbye,test,goodbye,0.8340841720608713
+goodbye for now,goodbye,test,goodbye,0.817076948049238
+end the conversation,goodbye,test,goodbye,0.6766380708034221
+explain photosynthesis,fallback,test,fallback,0.15537611915094335
+what is the capital of france,fallback,test,fallback,0.19156324142314485
+teach me guitar,fallback,test,fallback,0.15537611915094335
+make a birthday card,fallback,test,payment,0.4991687662705778
+convert kilometers to miles,fallback,test,contact,0.6334050801204488
+recommend a movie,fallback,test,fallback,0.15537611915094335
+how to grow tomatoes,fallback,test,contact,0.3682739540316869
+translate into spanish,fallback,test,fallback,0.15537611915094335

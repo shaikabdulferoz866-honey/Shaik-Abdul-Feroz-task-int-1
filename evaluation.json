@@ -1,0 +1,362 @@
+[
+  {
+    "text": "hey there",
+    "intent": "greeting",
+    "split": "validation"
+  },
+  {
+    "text": "morning assistant",
+    "intent": "greeting",
+    "split": "validation"
+  },
+  {
+    "text": "hello bot",
+    "intent": "greeting",
+    "split": "validation"
+  },
+  {
+    "text": "hi assistant",
+    "intent": "greeting",
+    "split": "test"
+  },
+  {
+    "text": "good morning bot",
+    "intent": "greeting",
+    "split": "test"
+  },
+  {
+    "text": "hey hello",
+    "intent": "greeting",
+    "split": "test"
+  },
+  {
+    "text": "greetings chatbot",
+    "intent": "greeting",
+    "split": "test"
+  },
+  {
+    "text": "can you track an order",
+    "intent": "order_status",
+    "split": "validation"
+  },
+  {
+    "text": "check my parcel status",
+    "intent": "order_status",
+    "split": "validation"
+  },
+  {
+    "text": "where is the package I ordered",
+    "intent": "order_status",
+    "split": "validation"
+  },
+  {
+    "text": "show order tracking",
+    "intent": "order_status",
+    "split": "test"
+  },
+  {
+    "text": "track my package please",
+    "intent": "order_status",
+    "split": "test"
+  },
+  {
+    "text": "check the status of my purchase",
+    "intent": "order_status",
+    "split": "test"
+  },
+  {
+    "text": "has my parcel shipped yet",
+    "intent": "order_status",
+    "split": "test"
+  },
+  {
+    "text": "what is the shipping fee",
+    "intent": "shipping",
+    "split": "validation"
+  },
+  {
+    "text": "how fast is express shipping",
+    "intent": "shipping",
+    "split": "validation"
+  },
+  {
+    "text": "standard shipping cost",
+    "intent": "shipping",
+    "split": "validation"
+  },
+  {
+    "text": "do you offer express delivery",
+    "intent": "shipping",
+    "split": "test"
+  },
+  {
+    "text": "how many days does shipping take",
+    "intent": "shipping",
+    "split": "test"
+  },
+  {
+    "text": "tell me the delivery charge",
+    "intent": "shipping",
+    "split": "test"
+  },
+  {
+    "text": "is international shipping available",
+    "intent": "shipping",
+    "split": "test"
+  },
+  {
+    "text": "can I return a product",
+    "intent": "returns",
+    "split": "validation"
+  },
+  {
+    "text": "what is your refund policy",
+    "intent": "returns",
+    "split": "validation"
+  },
+  {
+    "text": "how long is the return period",
+    "intent": "returns",
+    "split": "validation"
+  },
+  {
+    "text": "I need to return an order",
+    "intent": "returns",
+    "split": "test"
+  },
+  {
+    "text": "how can I request a refund",
+    "intent": "returns",
+    "split": "test"
+  },
+  {
+    "text": "can I exchange my item",
+    "intent": "returns",
+    "split": "test"
+  },
+  {
+    "text": "what is the return deadline",
+    "intent": "returns",
+    "split": "test"
+  },
+  {
+    "text": "what payment options are available",
+    "intent": "payment",
+    "split": "validation"
+  },
+  {
+    "text": "my card was declined",
+    "intent": "payment",
+    "split": "validation"
+  },
+  {
+    "text": "can I use UPI for payment",
+    "intent": "payment",
+    "split": "validation"
+  },
+  {
+    "text": "which cards do you accept",
+    "intent": "payment",
+    "split": "test"
+  },
+  {
+    "text": "how can I pay for my order",
+    "intent": "payment",
+    "split": "test"
+  },
+  {
+    "text": "payment transaction error",
+    "intent": "payment",
+    "split": "test"
+  },
+  {
+    "text": "do you support UPI payments",
+    "intent": "payment",
+    "split": "test"
+  },
+  {
+    "text": "what time are you open",
+    "intent": "hours",
+    "split": "validation"
+  },
+  {
+    "text": "tell me your working hours",
+    "intent": "hours",
+    "split": "validation"
+  },
+  {
+    "text": "are you open on Saturday",
+    "intent": "hours",
+    "split": "validation"
+  },
+  {
+    "text": "when do you open",
+    "intent": "hours",
+    "split": "test"
+  },
+  {
+    "text": "what are the support timings",
+    "intent": "hours",
+    "split": "test"
+  },
+  {
+    "text": "office opening hours",
+    "intent": "hours",
+    "split": "test"
+  },
+  {
+    "text": "do you work on weekends",
+    "intent": "hours",
+    "split": "test"
+  },
+  {
+    "text": "can I speak to an agent",
+    "intent": "contact",
+    "split": "validation"
+  },
+  {
+    "text": "how can I reach support",
+    "intent": "contact",
+    "split": "validation"
+  },
+  {
+    "text": "need human customer service",
+    "intent": "contact",
+    "split": "validation"
+  },
+  {
+    "text": "give me your contact details",
+    "intent": "contact",
+    "split": "test"
+  },
+  {
+    "text": "connect me with human support",
+    "intent": "contact",
+    "split": "test"
+  },
+  {
+    "text": "I want to talk to an agent",
+    "intent": "contact",
+    "split": "test"
+  },
+  {
+    "text": "how do I contact customer care",
+    "intent": "contact",
+    "split": "test"
+  },
+  {
+    "text": "bye bye",
+    "intent": "goodbye",
+    "split": "validation"
+  },
+  {
+    "text": "see you again",
+    "intent": "goodbye",
+    "split": "validation"
+  },
+  {
+    "text": "goodbye assistant",
+    "intent": "goodbye",
+    "split": "validation"
+  },
+  {
+    "text": "bye assistant",
+    "intent": "goodbye",
+    "split": "test"
+  },
+  {
+    "text": "see you later bot",
+    "intent": "goodbye",
+    "split": "test"
+  },
+  {
+    "text": "goodbye for now",
+    "intent": "goodbye",
+    "split": "test"
+  },
+  {
+    "text": "end the conversation",
+    "intent": "goodbye",
+    "split": "test"
+  },
+  {
+    "text": "what is quantum physics",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "write a poem",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "predict tomorrow weather",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "solve a quadratic equation",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "recipe for pasta",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "who won the cricket match",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "tell me a joke",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "play some music",
+    "intent": "fallback",
+    "split": "validation"
+  },
+  {
+    "text": "explain photosynthesis",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "what is the capital of France",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "teach me guitar",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "make a birthday card",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "convert kilometers to miles",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "recommend a movie",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "how to grow tomatoes",
+    "intent": "fallback",
+    "split": "test"
+  },
+  {
+    "text": "translate into Spanish",
+    "intent": "fallback",
+    "split": "test"
+  }
+]

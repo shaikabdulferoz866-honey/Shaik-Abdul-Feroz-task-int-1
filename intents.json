@@ -1,0 +1,165 @@
+{
+  "source": "Original fictional ShopAssist examples; no real customer data",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi there",
+        "hey",
+        "good morning",
+        "good evening",
+        "good afternoon",
+        "hello assistant",
+        "hey bot",
+        "hi chatbot",
+        "greetings",
+        "hello everyone",
+        "nice to meet you"
+      ],
+      "responses": [
+        "Hello! I am the demo ShopAssist bot. Ask me about orders, returns, shipping, payments, hours or support."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track my order",
+        "order status please",
+        "has my order shipped",
+        "check my order progress",
+        "track a purchase",
+        "where is my parcel",
+        "order tracking link",
+        "my package has not arrived",
+        "check delivery status of my order",
+        "locate my order",
+        "when will my ordered package arrive"
+      ],
+      "responses": [
+        "To track an order, open Orders in the demo store and select Track. I cannot access live orders."
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "what are shipping charges",
+        "how long does shipping take",
+        "shipping options",
+        "standard delivery time",
+        "express shipping available",
+        "how much is delivery",
+        "delivery fees",
+        "international shipping",
+        "do you ship overseas",
+        "free shipping policy",
+        "shipping speed",
+        "estimated shipping time"
+      ],
+      "responses": [
+        "Demo shipping policy: standard delivery takes 3\u20135 business days. Express options are shown at checkout."
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "how do I return an item",
+        "return policy",
+        "return my purchase",
+        "can I get a refund",
+        "refund request",
+        "exchange a product",
+        "send back an item",
+        "return window",
+        "how many days to return",
+        "refund processing time",
+        "return damaged goods",
+        "request an exchange"
+      ],
+      "responses": [
+        "Demo return policy: eligible items can be returned within 30 days. Open Orders to request a return."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "payment methods",
+        "do you accept credit cards",
+        "can I pay by UPI",
+        "payment failed",
+        "card payment declined",
+        "how to pay",
+        "accepted payment options",
+        "debit card accepted",
+        "checkout payment error",
+        "my transaction failed",
+        "UPI payment option",
+        "payment not working"
+      ],
+      "responses": [
+        "Demo checkout supports cards and UPI. If payment fails, check the payment provider or contact support. Do not share card details here."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "what are your opening hours",
+        "when are you open",
+        "business hours",
+        "support hours",
+        "what time do you close",
+        "opening time",
+        "are you open on weekends",
+        "customer service hours",
+        "working hours",
+        "what days are you open",
+        "when does support close",
+        "office timings"
+      ],
+      "responses": [
+        "Demo support hours are Monday\u2013Friday, 9 AM\u20136 PM. These are fictional service hours."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact customer support",
+        "talk to a human agent",
+        "how to contact you",
+        "customer care contact",
+        "support email address",
+        "speak to a person",
+        "connect to an agent",
+        "human assistance",
+        "help desk contact",
+        "contact number",
+        "reach customer service",
+        "talk to support staff"
+      ],
+      "responses": [
+        "For human support, use the Contact Us page in the demo store. This bot does not connect to a real agent."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "goodbye",
+        "bye",
+        "see you later",
+        "farewell",
+        "talk to you later",
+        "have a nice day",
+        "bye for now",
+        "see you soon",
+        "I am leaving",
+        "end chat",
+        "thanks goodbye",
+        "quit conversation"
+      ],
+      "responses": [
+        "Goodbye! Thanks for visiting the demo store."
+      ]
+    }
+  ]
+}

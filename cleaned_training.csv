@@ -1,0 +1,97 @@
+text,intent
+hello,greeting
+hi there,greeting
+hey,greeting
+good morning,greeting
+good evening,greeting
+good afternoon,greeting
+hello assistant,greeting
+hey bot,greeting
+hi chatbot,greeting
+greetings,greeting
+hello everyone,greeting
+nice to meet you,greeting
+where is my order,order_status
+track my order,order_status
+order status please,order_status
+has my order shipped,order_status
+check my order progress,order_status
+track a purchase,order_status
+where is my parcel,order_status
+order tracking link,order_status
+my package has not arrived,order_status
+check delivery status of my order,order_status
+locate my order,order_status
+when will my ordered package arrive,order_status
+what are shipping charges,shipping
+how long does shipping take,shipping
+shipping options,shipping
+standard delivery time,shipping
+express shipping available,shipping
+how much is delivery,shipping
+delivery fees,shipping
+international shipping,shipping
+do you ship overseas,shipping
+free shipping policy,shipping
+shipping speed,shipping
+estimated shipping time,shipping
+how do i return an item,returns
+return policy,returns
+return my purchase,returns
+can i get a refund,returns
+refund request,returns
+exchange a product,returns
+send back an item,returns
+return window,returns
+how many days to return,returns
+refund processing time,returns
+return damaged goods,returns
+request an exchange,returns
+payment methods,payment
+do you accept credit cards,payment
+can i pay by upi,payment
+payment failed,payment
+card payment declined,payment
+how to pay,payment
+accepted payment options,payment
+debit card accepted,payment
+checkout payment error,payment
+my transaction failed,payment
+upi payment option,payment
+payment not working,payment
+what are your opening hours,hours
+when are you open,hours
+business hours,hours
+support hours,hours
+what time do you close,hours
+opening time,hours
+are you open on weekends,hours
+customer service hours,hours
+working hours,hours
+what days are you open,hours
+when does support close,hours
+office timings,hours
+contact customer support,contact
+talk to a human agent,contact
+how to contact you,contact
+customer care contact,contact
+support email address,contact
+speak to a person,contact
+connect to an agent,contact
+human assistance,contact
+help desk contact,contact
+contact number,contact
+reach customer service,contact
+talk to support staff,contact
+goodbye,goodbye
+bye,goodbye
+see you later,goodbye
+farewell,goodbye
+talk to you later,goodbye
+have a nice day,goodbye
+bye for now,goodbye
+see you soon,goodbye
+i am leaving,goodbye
+end chat,goodbye
+thanks goodbye,goodbye
+quit conversation,goodbye

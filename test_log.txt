@@ -1,0 +1,22 @@
+test_api (test_chatbot.TestChatbot.test_api) ... ok
+test_api_invalid (test_chatbot.TestChatbot.test_api_invalid) ... ok
+test_api_type (test_chatbot.TestChatbot.test_api_type) ... ok
+test_blank (test_chatbot.TestChatbot.test_blank) ... ok
+test_conflict (test_chatbot.TestChatbot.test_conflict) ... ok
+test_context_untrusted (test_chatbot.TestChatbot.test_context_untrusted) ... ok
+test_duplicate (test_chatbot.TestChatbot.test_duplicate) ... ok
+test_health (test_chatbot.TestChatbot.test_health) ... ok
+test_home (test_chatbot.TestChatbot.test_home) ... ok
+test_invalid_type (test_chatbot.TestChatbot.test_invalid_type) ... ok
+test_known (test_chatbot.TestChatbot.test_known) ... ok
+test_no_tokens (test_chatbot.TestChatbot.test_no_tokens) ... ok
+test_normalize (test_chatbot.TestChatbot.test_normalize) ... ok
+test_repeat (test_chatbot.TestChatbot.test_repeat) ... ok
+test_split_disjoint (test_chatbot.TestChatbot.test_split_disjoint) ... ok
+test_too_long (test_chatbot.TestChatbot.test_too_long) ... ok
+test_unknown (test_chatbot.TestChatbot.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.037s
+
+OK

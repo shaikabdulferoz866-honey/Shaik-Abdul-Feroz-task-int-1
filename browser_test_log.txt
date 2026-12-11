@@ -1,0 +1,1 @@
+Browser navigation to local Uvicorn server was blocked by environment. Screenshot and GIF rendered from actual FastAPI TestClient responses in the supplied UI HTML; live browser fetch interaction remains unverified.
